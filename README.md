@@ -114,3 +114,9 @@ The best-performing configuration used:
 - Perform more extensive hyperparameter optimisation.
 - Investigate model explainability techniques.
 - Develop a maintenance-priority prediction interface.
+
+This project was collaboratively developed by a team of 4 members as an exploration of Machine Learning and Deep Learning techniques across regression and classification problems.
+
+The project involved data preprocessing, exploratory analysis, model development, experimentation, performance evaluation, and comparison of multiple algorithms
+
+Drive Link: https://drive.google.com/drive/folders/1gAQaC-0AtG178J6GA3ZrvYjrcWo9NjhG?usp=sharing
